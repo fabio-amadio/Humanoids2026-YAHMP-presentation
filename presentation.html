@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Matters in Humanoid General Motion Tracking? · Humanoids 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <main id="presentation">
+    <section class="slide slide--cover is-active">
+      <div class="cover-heading">
+        <img class="conference-logo" src="media/logo-humanoids-2026.png"
+          alt="Humanoids 2026">
+        <h1>What Matters in Humanoid<br>General Motion Tracking?</h1>
+        <p class="subtitle">An Empirical Study</p>
+        <p class="authors">Fabio Amadio and Enrico Mingo Hoffman</p>
+        <p class="cover-affiliation">Inria Centre at Université de Lorraine</p>
+      </div>
+      <img class="cover-art" src="media/cover-g1-viser.jpg" alt="G1 tracking different poses">
+      <footer class="cover-logos" aria-label="Affiliations and funding">
+        <img src="media/logo-hucebot.svg" alt="HUCEBOT">
+        <img src="media/logo-inria.svg" alt="Inria">
+        <img class="loria-logo" src="media/logo-loria.png" alt="LORIA">
+        <div class="funding">
+          <img src="media/logo-merlin.svg" alt="">
+          <p>ANR MeRLin<br>ANR-24-CE33-0753-01</p>
+        </div>
+      </footer>
+    </section>
+
+    <section class="slide">
+      <h2>Motivation and approach</h2>
+      <div class="slide-body split split--scheme">
+        <div class="copy">
+          <p>Recent works propose <strong>different methods for humanoid general motion tracking</strong>.</p>
+          <p>Comparing complete pipelines makes it <strong>hard to isolate the effects of individual design choices</strong>.</p>
+          <p class="approach-callout hidden" data-reveal-group="approach">We built the open-source framework <strong>YAHMP</strong> (<em>Yet Another Humanoid Motion&nbsp;Tracking&nbsp;Policy</em>) to <strong>study how design choices affect policy performance</strong>.</p>
+        </div>
+        <figure class="hidden" data-reveal-group="approach">
+          <img class="pipeline-image" src="media/yahmp-pipeline.png"
+            alt="YAHMP pipeline from motion retargeting to G1 deployment">
+        </figure>
+      </div>
+      <!-- Paper §I, Fig. 1 and Table I -->
+      <footer class="slide-footer">2</footer>
+    </section>
+
+    <section class="slide">
+      <h2>Training and evaluation</h2>
+      <div class="slide-body split experiment-body">
+        <div class="copy experiment-steps">
+          <article>
+            <h3>Training</h3>
+            <p class="motion-count"><strong>11,151</strong> retargeted AMASS and OMOMO motions</p>
+            <p>Train a <strong>nominal motion tracking</strong> policy and <strong>seven variants</strong>, one design change each. Keep the <strong>training motions and reward fixed</strong>.</p>
+          </article>
+          <article class="hidden" data-reveal-group="evaluation">
+            <h3>Evaluation</h3>
+            <p class="motion-count"><strong>1,024</strong> held-out test motions</p>
+            <p>We evaluate all eight policies in <strong>simulation</strong> on the same <strong>test reference motions</strong>, which were <strong>not seen during training</strong>. Every policy completes all clips <strong>without falling</strong>, and we <strong>compare tracking errors</strong> for the base, key bodies, and joints.</p>
+          </article>
+        </div>
+        <div class="experiment-images">
+          <figure>
+
+            <img src="media/amass-datasets-preview.png" alt="Human poses from AMASS">
+            <figcaption>AMASS motion examples</figcaption>
+          </figure>
+          <figure>
+
+            <img src="media/yahmp-retargeted-g1-hires.png" alt="Retargeted poses on G1">
+            <figcaption>Retargeted motions on G1</figcaption>
+          </figure>
+        </div>
+      </div>
+      <!-- Paper §§II-G, II-H and III · training and simulation evaluation -->
+      <footer class="slide-footer slide-footer--references">
+        <div class="slide-references">
+          <span>Mahmood et al., “AMASS: Archive of Motion Capture As Surface Shapes,” ICCV, 2019.</span>
+          <span>Li et al., “Object Motion Guided Human Motion Synthesis,” SIGGRAPH Asia, 2023.</span>
+        </div>
+        <span>3</span>
+      </footer>
+    </section>
+
+    <section class="slide">
+      <h2>Motion reference composition</h2>
+      <div class="slide-body variant-body motion-reference-body">
+        <p><strong>Explicit reference joint velocities are uncommon</strong> in the motion commands of recent tracking methods.</p>
+        <div class="split findings-pair motion-reference-setup">
+          <article>
+            <h3>With reference joint velocities – <em>nominal</em></h3>
+            <img class="motion-reference-diagram" src="media/motion-reference-nominal.svg"
+              alt="Policy inputs: joint and base references, plus proprioception">
+          </article>
+          <article>
+            <h3>Without reference joint velocities</h3>
+            <img class="motion-reference-diagram" src="media/motion-reference-pos-only.svg"
+              alt="Same policy inputs, with reference joint velocities removed">
+          </article>
+        </div>
+        <table class="results-table tracking-table hidden" data-reveal-group="results">
+          <caption><strong>Change in mean tracking error</strong> on the test motion set, <strong>relative to the nominal policy</strong></caption>
+          <colgroup><col class="variant-column"></colgroup>
+          <colgroup span="2"></colgroup>
+          <colgroup span="2"></colgroup>
+          <colgroup span="2"></colgroup>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">Variant</th>
+              <th scope="colgroup" colspan="2">Base</th>
+              <th scope="colgroup" colspan="2">Key bodies</th>
+              <th scope="colgroup" colspan="2">Joints</th>
+            </tr>
+            <tr>
+              <th scope="col">Position</th>
+              <th scope="col">Orientation</th>
+              <th scope="col">Position</th>
+              <th scope="col">Orientation</th>
+              <th scope="col">Position</th>
+              <th scope="col">Velocity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">No-ref-joint-vel</th>
+              <td class="error-up">+7%</td>
+              <td class="error-up"><strong>+14%</strong></td>
+              <td class="error-up">+9%</td>
+              <td class="error-up">+9%</td>
+              <td class="error-up">+8%</td>
+              <td class="error-up"><strong>+15%</strong></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="result-interpretation hidden" data-reveal-group="results">Excluding reference joint velocities <strong>degrades tracking across all metrics</strong>.</p>
+      </div>
+      <!-- Paper §II-B, Eqs. 1–3 and Tables I–II -->
+      <footer class="slide-footer">4</footer>
+    </section>
+
+    <section class="slide">
+      <h2>Observation history</h2>
+      <div class="slide-body variant-body">
+        <p>Observation history gives the policy short-term context. We <strong>test whether a longer history helps</strong>.</p>
+        <dl class="comparison-options comparison-options--three">
+          <div><dt>History-10 – <em>nominal</em></dt><dd>10 past steps.</dd></div>
+          <div><dt>No history</dt><dd>Current step only.</dd></div>
+          <div><dt>History-20</dt><dd>20 past steps.</dd></div>
+        </dl>
+        <table class="results-table tracking-table hidden" data-reveal-group="results">
+          <caption><strong>Change in mean tracking error</strong> on the test motion set, <strong>relative to the nominal policy</strong></caption>
+          <colgroup><col class="variant-column"></colgroup>
+          <colgroup span="2"></colgroup>
+          <colgroup span="2"></colgroup>
+          <colgroup span="2"></colgroup>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">Variant</th>
+              <th scope="colgroup" colspan="2">Base</th>
+              <th scope="colgroup" colspan="2">Key bodies</th>
+              <th scope="colgroup" colspan="2">Joints</th>
+            </tr>
+            <tr>
+              <th scope="col">Position</th>
+              <th scope="col">Orientation</th>
+              <th scope="col">Position</th>
+              <th scope="col">Orientation</th>
+              <th scope="col">Position</th>
+              <th scope="col">Velocity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">No history</th>
+              <td class="error-up"><strong>+38%</strong></td>
+              <td class="error-up"><strong>+50%</strong></td>
+              <td class="error-up">+10%</td>
+              <td class="error-up">+11%</td>
+              <td class="error-up">+10%</td>
+              <td class="error-up">+17%</td>
+            </tr>
+            <tr>
+              <th scope="row">History-20</th>
+              <td class="error-down">−6%</td>
+              <td class="error-down">−7%</td>
+              <td class="error-up">+1%</td>
+              <td class="error-up">+4%</td>
+              <td class="error-up">+4%</td>
+              <td class="error-up">+4%</td>
+            </tr>
+          </tbody>
+        </table>
+      <p class="result-interpretation hidden" data-reveal-group="results"><strong>Removing history</strong> sharply <strong>degrades tracking</strong>, especially at the base. History-20 lowers base errors but raises key-body and joint errors. <strong>History-10 offers a good balance</strong> between tracking accuracy and input size.</p>
+      </div>
+      <!-- Paper §II-B and Table II -->
+      <footer class="slide-footer">5</footer>
+    </section>
+
+    <section class="slide">
+      <h2>Residual actions</h2>
+      <div class="slide-body variant-body residual-body">
+        <p>Action outputs can be applied <strong>around a fixed default posture</strong> or as <strong>residuals around the reference pose</strong>.</p>
+        <div class="split findings-pair">
+          <article>
+            <h3>Residual actions – <em>nominal</em></h3>
+            <img class="action-diagram" src="media/residual-actions.svg"
+              alt="Joint target: reference pose plus scaled action">
+          </article>
+          <article>
+            <h3>No residual</h3>
+            <img class="action-diagram" src="media/non-residual-actions.svg"
+              alt="Joint target: default pose plus scaled action">
+          </article>
+        </div>
+        <table class="results-table tracking-table hidden" data-reveal-group="results">
+          <caption><strong>Change in mean tracking error</strong> on the test motion set, <strong>relative to the nominal policy</strong></caption>
+          <colgroup><col class="variant-column"></colgroup>
+          <colgroup span="2"></colgroup>
+          <colgroup span="2"></colgroup>
+          <colgroup span="2"></colgroup>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">Variant</th>
+              <th scope="colgroup" colspan="2">Base</th>
+              <th scope="colgroup" colspan="2">Key bodies</th>
+              <th scope="colgroup" colspan="2">Joints</th>
+            </tr>
+            <tr>
+              <th scope="col">Position</th>
+              <th scope="col">Orientation</th>
+              <th scope="col">Position</th>
+              <th scope="col">Orientation</th>
+              <th scope="col">Position</th>
+              <th scope="col">Velocity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">No residual</th>
+              <td class="error-up">+1%</td>
+              <td class="error-down">−5%</td>
+              <td class="error-up"><strong>+5%</strong></td>
+              <td class="error-up"><strong>+6%</strong></td>
+              <td class="error-up"><strong>+5%</strong></td>
+              <td>0%</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="result-interpretation hidden" data-reveal-group="results">Residual actions <strong>modestly improve posture tracking</strong>, with mixed results for base tracking.</p>
+      </div>
+      <!-- Paper §§II-C and III-A.3, Eqs. 4–5 and Table II -->
+      <footer class="slide-footer">6</footer>
+    </section>
+
+    <section class="slide">
+      <h2>Single-stage PPO vs. teacher–student training</h2>
+      <div class="slide-body variant-body training-body">
+        <p>Some humanoid motion tracking methods use teacher–student training. We test what the extra stage adds.</p>
+        <div class="split findings-pair training-comparison">
+          <article>
+            <h3>PPO – <em>nominal</em></h3>
+            <div>
+              <p>Asymmetric actor–critic</p>
+              <ul>
+                <li><strong>Actor:</strong> deployable observation</li>
+                <li><strong>Critic:</strong> + privileged observation</li>
+              </ul>
+            </div>
+          </article>
+          <article>
+            <h3>Teacher–student</h3>
+            <svg class="training-diagram" viewBox="0 0 760 166" role="img"
+              aria-label="A frozen privileged teacher guides the student through a KL term in its PPO objective.">
+              <defs>
+                <marker id="training-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+                  <path d="M1 1L6 3.5L1 6"/>
+                </marker>
+              </defs>
+              <text class="training-stage" x="8" y="21">1. Train the teacher</text>
+              <text class="training-stage" x="315" y="21">2. Train the student</text>
+              <line class="training-divider" x1="295" x2="295" y1="8" y2="158"/>
+              <rect x="144" y="54" width="125" height="48" rx="4"/>
+              <rect x="445" y="109" width="102" height="43" rx="4"/>
+              <rect x="591" y="54" width="161" height="48" rx="4"/>
+              <path d="M105 78H140" marker-end="url(#training-arrow)"/>
+              <path d="M415 130H441" marker-end="url(#training-arrow)"/>
+              <path class="training-signal" d="M269 78H587" marker-end="url(#training-arrow)"/>
+              <path class="training-signal" d="M547 130H671V106" marker-end="url(#training-arrow)"/>
+              <text class="training-label" text-anchor="middle">
+                <tspan x="54" y="70">Privileged</tspan><tspan x="54" y="86">observation</tspan>
+              </text>
+              <text class="training-node" x="206.5" y="69">Teacher</text>
+              <text class="training-label training-node" x="206.5" y="88">PPO</text>
+              <text class="training-label" x="428" y="63" text-anchor="middle">Frozen teacher policy</text>
+              <text class="training-label" text-anchor="middle">
+                <tspan x="365" y="122">Deployable</tspan><tspan x="365" y="138">observation</tspan>
+              </text>
+              <text class="training-node" x="496" y="130">Student</text>
+              <text class="training-label" x="609" y="145" text-anchor="middle">Student policy</text>
+              <text class="training-node" x="671.5" y="69">Student objective</text>
+              <text class="training-label training-node" x="671.5" y="88">PPO + λ KL</text>
+            </svg>
+          </article>
+        </div>
+        <table class="results-table tracking-table hidden" data-reveal-group="results">
+          <caption><strong>Change in mean tracking error</strong> on the test motion set, <strong>relative to the nominal policy</strong></caption>
+          <colgroup><col class="variant-column"></colgroup>
+          <colgroup span="2"></colgroup>
+          <colgroup span="2"></colgroup>
+          <colgroup span="2"></colgroup>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">Variant</th>
+              <th scope="colgroup" colspan="2">Base</th>
+              <th scope="colgroup" colspan="2">Key bodies</th>
+              <th scope="colgroup" colspan="2">Joints</th>
+            </tr>
+            <tr>
+              <th scope="col">Position</th>
+              <th scope="col">Orientation</th>
+              <th scope="col">Position</th>
+              <th scope="col">Orientation</th>
+              <th scope="col">Position</th>
+              <th scope="col">Velocity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Teacher–student</th>
+              <td class="error-down"><strong>−8%</strong></td>
+              <td class="error-up"><strong>+8%</strong></td>
+              <td>0%</td>
+              <td class="error-down">−8%</td>
+              <td class="error-down">−6%</td>
+              <td class="error-down">−3%</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="result-interpretation hidden" data-reveal-group="results"><strong>Teacher guidance yields only modest tracking gains</strong> despite the additional training stage.</p>
+      </div>
+      <!-- Paper §II-H, Eq. 9 and Table II -->
+      <footer class="slide-footer">7</footer>
+    </section>
+
+    <section class="slide">
+      <h2>Actuation profile: <i>K</i><sub>p</sub>, <i>K</i><sub>d</sub>, action scales</h2>
+      <div class="slide-body variant-body actuation-simulation">
+        <p>Recent humanoid motion tracking methods use <strong>different PD gains and action scales</strong>.</p>
+        <dl class="comparison-options">
+          <div>
+            <dt>Mechanics-based – <em>nominal</em></dt>
+            <dd><strong>Derive PD gains from reflected inertia</strong> as in <i>BeyondMimic</i>.<br><strong>Moderate impedance</strong> and <strong>overdamping</strong>.<br>Scale actions relative to each joint’s torque limit.</dd>
+          </div>
+          <div>
+            <dt>Stiffer fixed-scale</dt>
+            <dd>Use <strong>higher PD gains</strong> drawn from prior humanoid tracking work. Set the <strong>same fixed action scale</strong> for every joint.</dd>
+          </div>
+        </dl>
+        <h3 class="comparison-subtitle hidden" data-reveal-group="results">Simulation comparison</h3>
+        <table class="results-table tracking-table hidden" data-reveal-group="results">
+          <caption><strong>Change in mean tracking error</strong> on the test motion set, <strong>relative to the nominal policy</strong></caption>
+          <colgroup><col class="variant-column"></colgroup>
+          <colgroup span="2"></colgroup>
+          <colgroup span="2"></colgroup>
+          <colgroup span="2"></colgroup>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">Actuation profile</th>
+              <th scope="colgroup" colspan="2">Base</th>
+              <th scope="colgroup" colspan="2">Key bodies</th>
+              <th scope="colgroup" colspan="2">Joints</th>
+            </tr>
+            <tr>
+              <th scope="col">Position</th>
+              <th scope="col">Orientation</th>
+              <th scope="col">Position</th>
+              <th scope="col">Orientation</th>
+              <th scope="col">Position</th>
+              <th scope="col">Velocity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Stiffer fixed-scale</th>
+              <td class="error-up">+4%</td>
+              <td class="error-up">+8%</td>
+              <td class="error-down">−2%</td>
+              <td class="error-down">−7%</td>
+              <td class="error-down">−3%</td>
+              <td class="error-up">+2%</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="actuation-torques hidden" data-reveal-group="results">
+          <p class="detail">Mean peak torque across test motions · Mechanics-based → Stiffer fixed-scale</p>
+          <dl class="split">
+            <div>
+              <dt>Peak torque (all joints)</dt>
+              <dd>51.2 → 57.7 N&nbsp;m <span class="error-up">(+13%)</span></dd>
+            </div>
+            <div>
+              <dt>Peak torque (upper body)</dt>
+              <dd>22.8 → 32.2 N&nbsp;m <span class="error-up">(+41%)</span></dd>
+            </div>
+          </dl>
+        </div>
+        <p class="result-interpretation hidden" data-reveal-group="results">The mechanics-based profile <strong>limits torque peaks</strong> while maintaining <strong>comparable tracking accuracy</strong>.</p>
+      </div>
+      <!-- Paper §§II-D and III-A.4, Tables II, III and VI -->
+      <footer class="slide-footer slide-footer--references">
+        <span>Liao et al., “BeyondMimic: From motion tracking to versatile humanoid control via guided diffusion,” Science Robotics, 2026.</span>
+        <span>8</span>
+      </footer>
+    </section>
+
+    <section class="slide">
+      <h2>Actuation profile: <i>K</i><sub>p</sub>, <i>K</i><sub>d</sub>, action scales</h2>
+      <div class="slide-body actuation-body">
+        <h3 class="comparison-subtitle">Real G1 comparison (crouch motion)</h3>
+        <div class="split actuation-evidence">
+          <figure class="video-figure">
+            <div class="actuation-media">
+              <img class="print-poster" src="media/actuation-comparison.jpg" alt="G1 crouch with two actuation profiles">
+              <video data-slide-video
+                data-src="media/actuation-comparison.mp4" poster="media/actuation-comparison.jpg"
+                controls muted playsinline loop aria-label="G1 crouch: stiffer fixed-scale (left), mechanics-based (right)"></video>
+            </div>
+          </figure>
+          <div class="actuation-results">
+            <figure class="trace">
+              <img src="media/ankle-pitch.png" alt="Greater ankle pitch oscillation with the stiffer profile">
+              <figcaption>Measured right ankle pitch during the crouch motion.</figcaption>
+            </figure>
+            <div class="actuation-hardware-torques">
+              <strong>Peak absolute torque across all joints</strong>
+              <dl>
+                <div><dt>Stiffer fixed-scale</dt><dd class="error-up">75.2 N&nbsp;m</dd></div>
+                <div><dt>Mechanics-based</dt><dd>54.5 N&nbsp;m</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+        <p class="result-interpretation"><strong>Mechanics-based actuation profile</strong> helps sim-to-real transfer by <strong>reducing torque peaks</strong> and <strong>limiting oscillations</strong>.</p>
+      </div>
+      <!-- Paper §IV-C and Fig. 7 -->
+      <footer class="slide-footer">9</footer>
+    </section>
+
+    <section class="slide">
+      <h2>Hand-force randomization</h2>
+      <div class="slide-body split split--load hand-force-training">
+        <div class="copy">
+          <p>A policy that <strong>tracks well in free space</strong> may <strong>struggle to sustain contact forces</strong>.</p>
+          <p>Inspired by FALCON, we <strong>apply random hand forces during training</strong> so the policy learns to resist them while tracking the reference.</p>
+          <p>We vary where and how long each force acts, and scale it to respect joint torque limits.</p>
+        </div>
+        <figure class="video-figure">
+          <video data-slide-video data-src="media/g1-sim-pushes-pair.mp4" poster="media/g1-sim-pushes-pair.jpg"
+            controls muted playsinline loop aria-label="G1 tracking under random wrist forces, at 2× speed"></video>
+          <img class="print-poster" src="media/g1-sim-pushes-pair.jpg" alt="Simulated wrist forces on G1">
+        </figure>
+      </div>
+      <!-- Paper §II-F -->
+      <footer class="slide-footer slide-footer--references">
+        <span>Zhang et al., “FALCON: Learning Force-Adaptive Humanoid Loco-Manipulation,” L4DC, 2026.</span>
+        <span>10</span>
+      </footer>
+    </section>
+
+    <section class="slide">
+      <h2>Hand-force randomization</h2>
+      <div class="slide-body split split--load">
+        <figure class="video-figure">
+          <video data-slide-video data-src="media/hand-load-comparison.mp4" poster="media/hand-load-comparison.jpg"
+            controls muted playsinline aria-label="Arm loading with and without hand-force randomization, at 2× speed"></video>
+          <img class="print-poster" src="media/hand-load-comparison.jpg" alt="Both policies holding 4 kg">
+        </figure>
+        <div class="copy">
+          <h3 class="comparison-subtitle">Arm loading experiment</h3>
+          <p>On the real G1, we test policies <strong>trained with and without hand-force randomization</strong>. Each tracks the same arm posture as we <strong>add weight to the hand</strong>.</p>
+          <table class="results-table hand-load-table">
+            <caption>Mean right-elbow <strong>displacement from the unloaded posture</strong></caption>
+            <thead>
+              <tr>
+                <th scope="col">Hand-force<br>randomization</th>
+                <th scope="col">1 kg</th><th scope="col">2 kg</th><th scope="col">3 kg</th>
+                <th scope="col">4 kg</th><th scope="col">5 kg</th><th scope="col">6 kg</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Disabled</th><td>3.2°</td><td>8.3°</td><td>13.3°</td>
+                <td>15.5°</td><td>–</td><td>–</td>
+              </tr>
+              <tr>
+                <th scope="row">Enabled</th><td class="decrease">1.5°</td><td class="decrease">3.0°</td><td class="decrease">3.0°</td>
+                <td class="decrease">6.6°</td><td>7.9°</td><td>9.4°</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <!-- Paper §IV-B, Table IV and Fig. 5 -->
+      <footer class="slide-footer">11</footer>
+    </section>
+
+    <section class="slide">
+      <h2>Hand-force randomization</h2>
+      <div class="slide-body split replay-body">
+        <figure class="video-figure">
+          <video data-slide-video data-src="media/box-lift.mp4" poster="media/box-lift.jpg"
+            controls muted playsinline loop aria-label="G1 lifting a 1.5 kg box"></video>
+          <img class="print-poster" src="media/box-lift.jpg" alt="G1 standing with the box">
+        </figure>
+        <div class="copy">
+          <h3 class="comparison-subtitle">Box lifting demonstration</h3>
+          <p>G1 completes the 1.5 kg box lift only with the policy trained with <strong>random hand forces</strong>.</p>
+          <p class="result-interpretation">Training with <strong>random hand forces</strong> improves the robot’s ability to <strong>perform forceful interactions</strong>.</p>
+        </div>
+      </div>
+      <!-- Paper §IV-B and Fig. 6 -->
+      <footer class="slide-footer">12</footer>
+    </section>
+
+    <section class="slide">
+      <h2>Comparison with TWIST2</h2>
+      <div class="slide-body variant-body twist-comparison">
+        <p>We <strong>retrain TWIST2</strong> with its original code and configuration, using the <strong>same training motions</strong> and <strong>training budget</strong> as YAHMP. We evaluate both pipelines in simulation on the <strong>same 1,024 held-out test motions</strong>.</p>
+        <figure class="twist-results">
+          <img src="media/twist2-comparison.svg"
+            alt="TWIST2 error vs. nominal YAHMP: base position/orientation +32%/+36%, key bodies −10%/+51%, joint position/velocity +38%/+81%.">
+          <figcaption><strong>Change in mean tracking error</strong> on the test motion set, <strong>relative to nominal YAHMP</strong></figcaption>
+        </figure>
+        <p class="result-interpretation">Nominal <strong>YAHMP</strong> achieves <strong>substantially lower tracking errors</strong> on most metrics in this test set.</p>
+      </div>
+      <!-- Paper §III-B and Table II · TWIST2: https://arxiv.org/abs/2511.02832 -->
+      <footer class="slide-footer">13</footer>
+    </section>
+
+    <section class="slide">
+      <h2>Deployment on the real Unitree G1</h2>
+      <div class="slide-body deployment-body">
+        <figure class="video-figure video-figure--landscape">
+          <video data-slide-video data-src="media/deployment-slide.mp4" poster="media/deployment-slide.jpg"
+            controls muted playsinline aria-label="Zero-shot tracking on G1, including perturbations and continuous tracking"></video>
+          <img class="print-poster" src="media/deployment-slide.jpg" alt="Motion tracking in simulation and on G1">
+        </figure>
+      </div>
+      <!-- Paper §IV-A and Figs. 3–4 -->
+      <footer class="slide-footer">14</footer>
+    </section>
+
+    <section class="slide">
+      <h2>Conclusions</h2>
+      <div class="slide-body split takeaways">
+        <p class="conclusions-intro">We studied <strong>humanoid motion tracking design choices</strong> with ablations in simulation and tests on the real G1.</p>
+        <dl>
+          <div><dt>Policy inputs</dt><dd><strong>Explicit reference joint velocities</strong> and a <strong>10-step observation history</strong> gave the clearest gains in tracking accuracy.</dd></div>
+          <div><dt>Actuation profile</dt><dd><strong>Moderate stiffness and overdamping</strong> help sim-to-real transfer, <strong>limiting torque peaks and oscillations</strong> while maintaining good tracking accuracy.</dd></div>
+          <div><dt>Hand-force randomization</dt><dd><strong>Training with random hand forces</strong> helped the robot better <strong>sustain external loads</strong> and <strong>enabled forceful interactions</strong>.</dd></div>
+        </dl>
+        <a class="project-link" href="https://github.com/hucebot/yahmp">
+          <img src="media/yahmp-repository-qr.png" alt="QR code for the YAHMP repository">
+          <span>github.com/hucebot/yahmp</span>
+        </a>
+      </div>
+      <footer class="slide-footer">15</footer>
+    </section>
+  </main>
+</body>
+</html>

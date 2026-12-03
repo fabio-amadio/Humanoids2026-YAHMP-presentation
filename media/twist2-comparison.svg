@@ -1,0 +1,978 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.8pt" height="248.4pt" viewBox="0 0 820.8 248.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.5.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 248.4 
+L 820.8 248.4 
+L 820.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 164.16 218.592 
+L 804.384 218.592 
+L 804.384 34.776 
+L 164.16 34.776 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 311.096656 43.131273 
+L 479.024262 43.131273 
+L 479.024262 57.827844 
+L 311.096656 57.827844 
+z
+" clip-path="url(#p6720de2717)" style="fill: #913d27"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 311.096656 70.347145 
+L 500.015213 70.347145 
+L 500.015213 85.043716 
+L 311.096656 85.043716 
+z
+" clip-path="url(#p6720de2717)" style="fill: #913d27"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 311.096656 105.727779 
+L 258.619279 105.727779 
+L 258.619279 120.424349 
+L 311.096656 120.424349 
+z
+" clip-path="url(#p6720de2717)" style="fill: #176b61"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 311.096656 132.943651 
+L 578.731279 132.943651 
+L 578.731279 147.640221 
+L 311.096656 147.640221 
+z
+" clip-path="url(#p6720de2717)" style="fill: #913d27"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 311.096656 168.324284 
+L 510.510689 168.324284 
+L 510.510689 183.020855 
+L 311.096656 183.020855 
+z
+" clip-path="url(#p6720de2717)" style="fill: #913d27"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 311.096656 195.540156 
+L 736.16341 195.540156 
+L 736.16341 210.236727 
+L 311.096656 210.236727 
+z
+" clip-path="url(#p6720de2717)" style="fill: #913d27"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <!-- 0% -->
+      <g style="fill: #475c70" transform="translate(302.340484 233.611688)scale(0.11 -0.11)">
+       <defs>
+        <path id="Satoshi-Regular-30" d="M 352 2291 
+C 352 864 1037 -83 2189 -83 
+C 3334 -83 4019 864 4019 2291 
+C 4019 3712 3322 4672 2189 4672 
+C 1050 4672 352 3712 352 2291 
+z
+M 806 2291 
+C 806 3488 1312 4250 2189 4250 
+C 3066 4250 3571 3488 3571 2291 
+C 3571 1101 3066 333 2189 333 
+C 1312 333 806 1101 806 2291 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-25" d="M 2554 3533 
+C 2554 4192 2086 4672 1434 4672 
+C 781 4672 307 4192 307 3533 
+C 307 2874 781 2400 1434 2400 
+C 2086 2400 2554 2874 2554 3533 
+z
+M 4877 4582 
+L 4410 4582 
+L 934 0 
+L 1395 0 
+L 4877 4582 
+z
+M 2170 3533 
+C 2170 3085 1862 2765 1434 2765 
+C 998 2765 691 3085 691 3533 
+C 691 3987 992 4301 1434 4301 
+C 1869 4301 2170 3987 2170 3533 
+z
+M 5510 1050 
+C 5510 1709 5043 2189 4390 2189 
+C 3738 2189 3264 1709 3264 1050 
+C 3264 390 3738 -83 4390 -83 
+C 5043 -83 5510 390 5510 1050 
+z
+M 5126 1050 
+C 5126 602 4819 288 4390 288 
+C 3955 288 3648 602 3648 1050 
+C 3648 1504 3949 1818 4390 1818 
+C 4826 1818 5126 1504 5126 1050 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Satoshi-Regular-30"/>
+       <use xlink:href="#Satoshi-Regular-25" x="68.299988"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <!-- Base position -->
+      <g style="fill: #142b44" transform="translate(72.537813 55.582996)scale(0.14 -0.14)">
+       <defs>
+        <path id="Satoshi-Regular-42" d="M 557 0 
+L 2330 0 
+C 3200 0 3750 467 3750 1203 
+C 3750 1766 3482 2138 2950 2310 
+C 3424 2496 3661 2861 3661 3398 
+C 3661 4134 3117 4582 2234 4582 
+L 557 4582 
+L 557 0 
+z
+M 2227 4173 
+C 2842 4173 3187 3872 3187 3360 
+C 3187 2816 2861 2496 2285 2496 
+L 1018 2496 
+L 1018 4173 
+L 2227 4173 
+z
+M 2330 2093 
+C 2925 2093 3283 1779 3283 1261 
+C 3283 730 2931 416 2330 416 
+L 1018 416 
+L 1018 2093 
+L 2330 2093 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-61" d="M 1350 -77 
+C 1875 -77 2298 154 2490 544 
+L 2547 0 
+L 2918 0 
+L 2918 2003 
+C 2918 2822 2394 3181 1677 3181 
+C 915 3181 403 2778 403 2150 
+L 806 2150 
+C 806 2566 1126 2810 1664 2810 
+C 2118 2810 2483 2618 2483 2010 
+L 2483 1907 
+L 1459 1824 
+C 736 1766 301 1408 301 838 
+C 301 294 691 -77 1350 -77 
+z
+M 1453 282 
+C 1030 282 749 474 749 851 
+C 749 1197 986 1453 1568 1504 
+L 2483 1574 
+L 2483 1408 
+C 2483 736 2106 282 1453 282 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-73" d="M 198 870 
+C 198 294 634 -77 1331 -77 
+C 2035 -77 2509 288 2509 845 
+C 2509 1293 2266 1542 1728 1677 
+L 1197 1811 
+C 858 1894 691 2061 691 2298 
+C 691 2630 934 2816 1370 2816 
+C 1786 2816 2035 2605 2048 2246 
+L 2477 2246 
+C 2458 2822 2035 3181 1382 3181 
+C 717 3181 262 2835 262 2291 
+C 262 1869 525 1587 1062 1453 
+L 1594 1318 
+C 1958 1229 2086 1082 2086 826 
+C 2086 493 1805 288 1325 288 
+C 890 288 621 512 621 870 
+L 198 870 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-65" d="M 1760 -77 
+C 2490 -77 2970 275 3136 928 
+L 2714 928 
+C 2598 518 2272 301 1766 301 
+C 1101 301 704 736 672 1491 
+L 3136 1491 
+L 3136 1709 
+C 3136 2586 2566 3181 1728 3181 
+C 845 3181 243 2515 243 1549 
+C 243 576 851 -77 1760 -77 
+z
+M 1728 2803 
+C 2310 2803 2694 2406 2694 1811 
+L 685 1811 
+C 762 2419 1146 2803 1728 2803 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-20" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-70" d="M 461 -1350 
+L 902 -1350 
+L 902 595 
+C 1120 147 1536 -77 2061 -77 
+C 2976 -77 3494 627 3494 1562 
+C 3494 2496 2957 3181 2061 3181 
+C 1542 3181 1107 2950 890 2470 
+L 845 3098 
+L 461 3098 
+L 461 -1350 
+z
+M 909 1549 
+C 909 2266 1306 2778 1984 2778 
+C 2656 2778 3046 2266 3046 1549 
+C 3046 838 2656 320 1984 320 
+C 1306 320 909 838 909 1549 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-6f" d="M 243 1549 
+C 243 608 909 -77 1818 -77 
+C 2726 -77 3392 608 3392 1549 
+C 3392 2496 2726 3181 1818 3181 
+C 909 3181 243 2496 243 1549 
+z
+M 691 1555 
+C 691 2272 1152 2784 1818 2784 
+C 2477 2784 2944 2272 2944 1555 
+C 2944 826 2477 320 1818 320 
+C 1152 320 691 826 691 1555 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-69" d="M 678 3949 
+C 858 3949 1011 4096 1011 4275 
+C 1011 4454 858 4608 678 4608 
+C 499 4608 352 4454 352 4275 
+C 352 4096 499 3949 678 3949 
+z
+M 461 0 
+L 902 0 
+L 902 3098 
+L 461 3098 
+L 461 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-74" d="M 1171 0 
+L 1171 2726 
+L 1792 2726 
+L 1792 3098 
+L 1171 3098 
+L 1171 4077 
+L 736 4077 
+L 736 3098 
+L 115 3098 
+L 115 2726 
+L 736 2726 
+L 736 0 
+L 1171 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-6e" d="M 902 0 
+L 902 1619 
+C 902 2317 1261 2778 1894 2778 
+C 2406 2778 2733 2522 2733 1798 
+L 2733 0 
+L 3174 0 
+L 3174 1894 
+C 3174 2675 2822 3181 1971 3181 
+C 1523 3181 1114 2957 909 2560 
+L 845 3098 
+L 461 3098 
+L 461 0 
+L 902 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Satoshi-Regular-42"/>
+       <use xlink:href="#Satoshi-Regular-61" x="62.899994"/>
+       <use xlink:href="#Satoshi-Regular-73" x="115.099991"/>
+       <use xlink:href="#Satoshi-Regular-65" x="158.499985"/>
+       <use xlink:href="#Satoshi-Regular-20" x="211.299973"/>
+       <use xlink:href="#Satoshi-Regular-70" x="238.999969"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="297.399963"/>
+       <use xlink:href="#Satoshi-Regular-73" x="354.199951"/>
+       <use xlink:href="#Satoshi-Regular-69" x="397.599945"/>
+       <use xlink:href="#Satoshi-Regular-74" x="418.899933"/>
+       <use xlink:href="#Satoshi-Regular-69" x="448.699921"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="469.999908"/>
+       <use xlink:href="#Satoshi-Regular-6e" x="526.799896"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <!-- Base orientation -->
+      <g style="fill: #142b44" transform="translate(55.221563 82.798868)scale(0.14 -0.14)">
+       <defs>
+        <path id="Satoshi-Regular-72" d="M 2080 3136 
+C 1971 3162 1888 3168 1792 3168 
+C 1357 3168 1030 2950 909 2618 
+L 877 3098 
+L 461 3098 
+L 461 0 
+L 902 0 
+L 902 1766 
+C 902 2355 1267 2739 1837 2739 
+L 2080 2739 
+L 2080 3136 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Satoshi-Regular-42"/>
+       <use xlink:href="#Satoshi-Regular-61" x="62.899994"/>
+       <use xlink:href="#Satoshi-Regular-73" x="115.099991"/>
+       <use xlink:href="#Satoshi-Regular-65" x="158.499985"/>
+       <use xlink:href="#Satoshi-Regular-20" x="211.299973"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="238.999969"/>
+       <use xlink:href="#Satoshi-Regular-72" x="295.799957"/>
+       <use xlink:href="#Satoshi-Regular-69" x="330.299942"/>
+       <use xlink:href="#Satoshi-Regular-65" x="351.59993"/>
+       <use xlink:href="#Satoshi-Regular-6e" x="404.399918"/>
+       <use xlink:href="#Satoshi-Regular-74" x="460.599915"/>
+       <use xlink:href="#Satoshi-Regular-61" x="490.399902"/>
+       <use xlink:href="#Satoshi-Regular-74" x="542.599899"/>
+       <use xlink:href="#Satoshi-Regular-69" x="572.399887"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="593.699875"/>
+       <use xlink:href="#Satoshi-Regular-6e" x="650.499863"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <!-- Key-body position -->
+      <g style="fill: #142b44" transform="translate(42.76375 118.179501)scale(0.14 -0.14)">
+       <defs>
+        <path id="Satoshi-Regular-4b" d="M 1018 4582 
+L 557 4582 
+L 557 0 
+L 1018 0 
+L 1018 1139 
+L 1920 2259 
+L 3264 0 
+L 3802 0 
+L 2221 2643 
+L 3776 4582 
+L 3226 4582 
+L 1018 1824 
+L 1018 4582 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-79" d="M 147 -1350 
+C 288 -1382 429 -1395 614 -1395 
+C 1056 -1395 1357 -1197 1536 -710 
+L 2957 3098 
+L 2502 3098 
+L 1523 397 
+L 525 3098 
+L 58 3098 
+L 1312 -186 
+L 1178 -550 
+C 1024 -966 755 -986 486 -986 
+L 147 -986 
+L 147 -1350 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-2d" d="M 410 1485 
+L 2266 1485 
+L 2266 1882 
+L 410 1882 
+L 410 1485 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-62" d="M 845 0 
+L 890 634 
+C 1107 154 1536 -77 2054 -77 
+C 2957 -77 3494 614 3494 1542 
+C 3494 2477 2970 3181 2067 3181 
+C 1542 3181 1120 2950 902 2496 
+L 902 4666 
+L 461 4666 
+L 461 0 
+L 845 0 
+z
+M 909 1555 
+C 909 2266 1306 2784 1984 2784 
+C 2656 2784 3046 2266 3046 1555 
+C 3046 838 2656 326 1984 326 
+C 1306 326 909 838 909 1555 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-64" d="M 1677 -77 
+C 2195 -77 2630 154 2848 634 
+L 2893 0 
+L 3277 0 
+L 3277 4666 
+L 2835 4666 
+L 2835 2509 
+C 2618 2957 2208 3181 1696 3181 
+C 774 3181 243 2477 243 1542 
+C 243 614 774 -77 1677 -77 
+z
+M 1754 326 
+C 1082 326 691 838 691 1555 
+C 691 2266 1082 2784 1754 2784 
+C 2432 2784 2829 2266 2829 1555 
+C 2829 838 2432 326 1754 326 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Satoshi-Regular-4b"/>
+       <use xlink:href="#Satoshi-Regular-65" x="61.599991"/>
+       <use xlink:href="#Satoshi-Regular-79" x="114.399979"/>
+       <use xlink:href="#Satoshi-Regular-2d" x="161.499969"/>
+       <use xlink:href="#Satoshi-Regular-62" x="203.299957"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="261.699951"/>
+       <use xlink:href="#Satoshi-Regular-64" x="318.499939"/>
+       <use xlink:href="#Satoshi-Regular-79" x="376.899933"/>
+       <use xlink:href="#Satoshi-Regular-20" x="423.999924"/>
+       <use xlink:href="#Satoshi-Regular-70" x="451.699921"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="510.099915"/>
+       <use xlink:href="#Satoshi-Regular-73" x="566.899902"/>
+       <use xlink:href="#Satoshi-Regular-69" x="610.299896"/>
+       <use xlink:href="#Satoshi-Regular-74" x="631.599884"/>
+       <use xlink:href="#Satoshi-Regular-69" x="661.399872"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="682.69986"/>
+       <use xlink:href="#Satoshi-Regular-6e" x="739.499847"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <!-- Key-body orientation -->
+      <g style="fill: #142b44" transform="translate(25.4475 145.395374)scale(0.14 -0.14)">
+       <use xlink:href="#Satoshi-Regular-4b"/>
+       <use xlink:href="#Satoshi-Regular-65" x="61.599991"/>
+       <use xlink:href="#Satoshi-Regular-79" x="114.399979"/>
+       <use xlink:href="#Satoshi-Regular-2d" x="161.499969"/>
+       <use xlink:href="#Satoshi-Regular-62" x="203.299957"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="261.699951"/>
+       <use xlink:href="#Satoshi-Regular-64" x="318.499939"/>
+       <use xlink:href="#Satoshi-Regular-79" x="376.899933"/>
+       <use xlink:href="#Satoshi-Regular-20" x="423.999924"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="451.699921"/>
+       <use xlink:href="#Satoshi-Regular-72" x="508.499908"/>
+       <use xlink:href="#Satoshi-Regular-69" x="542.999893"/>
+       <use xlink:href="#Satoshi-Regular-65" x="564.299881"/>
+       <use xlink:href="#Satoshi-Regular-6e" x="617.099869"/>
+       <use xlink:href="#Satoshi-Regular-74" x="673.299866"/>
+       <use xlink:href="#Satoshi-Regular-61" x="703.099854"/>
+       <use xlink:href="#Satoshi-Regular-74" x="755.29985"/>
+       <use xlink:href="#Satoshi-Regular-69" x="785.099838"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="806.399826"/>
+       <use xlink:href="#Satoshi-Regular-6e" x="863.199814"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <!-- Joint position -->
+      <g style="fill: #142b44" transform="translate(72.008438 180.776007)scale(0.14 -0.14)">
+       <defs>
+        <path id="Satoshi-Regular-4a" d="M 128 1261 
+C 128 467 602 -77 1427 -77 
+C 2202 -77 2739 422 2739 1254 
+L 2739 4582 
+L 2278 4582 
+L 2278 1267 
+C 2278 723 2010 358 1427 358 
+C 870 358 576 717 576 1261 
+L 576 1440 
+L 128 1440 
+L 128 1261 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Satoshi-Regular-4a"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="50.999985"/>
+       <use xlink:href="#Satoshi-Regular-69" x="107.799973"/>
+       <use xlink:href="#Satoshi-Regular-6e" x="129.09996"/>
+       <use xlink:href="#Satoshi-Regular-74" x="185.299957"/>
+       <use xlink:href="#Satoshi-Regular-20" x="215.099945"/>
+       <use xlink:href="#Satoshi-Regular-70" x="242.799942"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="301.199936"/>
+       <use xlink:href="#Satoshi-Regular-73" x="357.999924"/>
+       <use xlink:href="#Satoshi-Regular-69" x="401.399918"/>
+       <use xlink:href="#Satoshi-Regular-74" x="422.699905"/>
+       <use xlink:href="#Satoshi-Regular-69" x="452.499893"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="473.799881"/>
+       <use xlink:href="#Satoshi-Regular-6e" x="530.599869"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <!-- Joint velocity -->
+      <g style="fill: #142b44" transform="translate(73.929063 207.991879)scale(0.14 -0.14)">
+       <defs>
+        <path id="Satoshi-Regular-76" d="M 1325 0 
+L 1766 0 
+L 3053 3098 
+L 2598 3098 
+L 1786 1101 
+C 1696 877 1613 672 1555 461 
+C 1498 666 1414 877 1331 1101 
+L 531 3098 
+L 58 3098 
+L 1325 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-6c" d="M 922 0 
+L 922 4666 
+L 480 4666 
+L 480 0 
+L 922 0 
+z
+" transform="scale(0.015625)"/>
+        <path id="Satoshi-Regular-63" d="M 243 1542 
+C 243 570 838 -77 1715 -77 
+C 2419 -77 2970 339 3117 973 
+L 2669 973 
+C 2547 576 2176 320 1715 320 
+C 1088 320 678 813 678 1549 
+C 678 2310 1120 2790 1747 2790 
+C 2176 2790 2547 2554 2662 2125 
+L 3104 2125 
+C 2982 2765 2458 3181 1741 3181 
+C 838 3181 243 2515 243 1542 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Satoshi-Regular-4a"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="50.999985"/>
+       <use xlink:href="#Satoshi-Regular-69" x="107.799973"/>
+       <use xlink:href="#Satoshi-Regular-6e" x="129.09996"/>
+       <use xlink:href="#Satoshi-Regular-74" x="185.299957"/>
+       <use xlink:href="#Satoshi-Regular-20" x="215.099945"/>
+       <use xlink:href="#Satoshi-Regular-76" x="242.799942"/>
+       <use xlink:href="#Satoshi-Regular-65" x="291.399933"/>
+       <use xlink:href="#Satoshi-Regular-6c" x="344.199921"/>
+       <use xlink:href="#Satoshi-Regular-6f" x="366.099915"/>
+       <use xlink:href="#Satoshi-Regular-63" x="422.899902"/>
+       <use xlink:href="#Satoshi-Regular-69" x="474.899887"/>
+       <use xlink:href="#Satoshi-Regular-74" x="496.199875"/>
+       <use xlink:href="#Satoshi-Regular-79" x="525.999863"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_8">
+    <path d="M 311.096656 218.592 
+L 311.096656 34.776 
+" clip-path="url(#p6720de2717)" style="fill: none; stroke: #475c70; stroke-linecap: square"/>
+   </g>
+   <g id="text_8">
+    <!-- +32% -->
+    <g style="fill: #913d27" transform="translate(489.519738 54.106433)scale(0.14 -0.14)">
+     <defs>
+      <path id="Satoshi-Regular-2b" d="M 512 2355 
+L 512 1958 
+L 1914 1958 
+L 1914 550 
+L 2310 550 
+L 2310 1958 
+L 3712 1958 
+L 3712 2355 
+L 2310 2355 
+L 2310 3757 
+L 1914 3757 
+L 1914 2355 
+L 512 2355 
+z
+" transform="scale(0.015625)"/>
+      <path id="Satoshi-Regular-33" d="M 1619 2458 
+C 2438 2458 2886 2067 2886 1440 
+C 2886 774 2445 339 1760 339 
+C 1114 339 704 736 704 1395 
+L 250 1395 
+C 250 480 858 -77 1760 -77 
+C 2688 -77 3354 518 3354 1427 
+C 3354 2259 2739 2803 1882 2848 
+L 3251 4211 
+L 3251 4582 
+L 474 4582 
+L 474 4173 
+L 2669 4173 
+L 1254 2778 
+L 1254 2458 
+L 1619 2458 
+z
+" transform="scale(0.015625)"/>
+      <path id="Satoshi-Regular-32" d="M 3309 0 
+L 3309 429 
+L 998 429 
+L 2067 1363 
+C 2982 2163 3283 2605 3283 3270 
+C 3283 4109 2707 4666 1843 4666 
+C 941 4666 333 4032 307 3072 
+L 768 3072 
+C 787 3782 1203 4243 1837 4243 
+C 2445 4243 2816 3866 2816 3245 
+C 2816 2701 2598 2381 1754 1645 
+L 288 365 
+L 288 0 
+L 3309 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Satoshi-Regular-2b"/>
+     <use xlink:href="#Satoshi-Regular-33" x="65.999985"/>
+     <use xlink:href="#Satoshi-Regular-32" x="122.799973"/>
+     <use xlink:href="#Satoshi-Regular-25" x="178.999969"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <!-- +36% -->
+    <g style="fill: #913d27" transform="translate(510.510689 81.322305)scale(0.14 -0.14)">
+     <defs>
+      <path id="Satoshi-Regular-36" d="M 870 3040 
+C 442 2451 294 2080 294 1549 
+C 294 634 1018 -77 1939 -77 
+C 2854 -77 3565 608 3565 1549 
+C 3565 2445 2931 3142 1978 3142 
+C 1766 3142 1568 3098 1350 2989 
+L 2554 4582 
+L 2016 4582 
+L 870 3040 
+z
+M 762 1542 
+C 762 2240 1242 2739 1939 2739 
+C 2618 2739 3104 2240 3104 1542 
+C 3104 845 2618 339 1939 339 
+C 1242 339 762 845 762 1542 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Satoshi-Regular-2b"/>
+     <use xlink:href="#Satoshi-Regular-33" x="65.999985"/>
+     <use xlink:href="#Satoshi-Regular-36" x="122.799973"/>
+     <use xlink:href="#Satoshi-Regular-25" x="183.09996"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <!-- −10% -->
+    <g style="fill: #176b61" transform="translate(211.918491 116.702939)scale(0.14 -0.14)">
+     <defs>
+      <path id="Satoshi-Regular-2212" d="M 512 2355 
+L 512 1958 
+L 3712 1958 
+L 3712 2355 
+L 512 2355 
+z
+" transform="scale(0.015625)"/>
+      <path id="Satoshi-Regular-31" d="M 1158 4166 
+L 1158 0 
+L 1600 0 
+L 1600 4582 
+L 224 4582 
+L 224 4166 
+L 1158 4166 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Satoshi-Regular-2212"/>
+     <use xlink:href="#Satoshi-Regular-31" x="65.999985"/>
+     <use xlink:href="#Satoshi-Regular-30" x="99.399979"/>
+     <use xlink:href="#Satoshi-Regular-25" x="167.699966"/>
+    </g>
+   </g>
+   <g id="text_11">
+    <!-- +51% -->
+    <g style="fill: #913d27" transform="translate(589.226754 143.918811)scale(0.14 -0.14)">
+     <defs>
+      <path id="Satoshi-Regular-35" d="M 1856 -77 
+C 2816 -77 3469 576 3469 1498 
+C 3469 2355 2880 3040 1926 3040 
+C 1568 3040 1235 2925 979 2720 
+L 1325 4160 
+L 3206 4160 
+L 3206 4582 
+L 992 4582 
+L 442 2278 
+L 806 2163 
+C 1056 2438 1440 2630 1862 2630 
+C 2586 2630 3002 2125 3002 1485 
+C 3002 806 2554 346 1862 346 
+C 1210 346 806 742 806 1402 
+L 346 1402 
+C 346 499 934 -77 1856 -77 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Satoshi-Regular-2b"/>
+     <use xlink:href="#Satoshi-Regular-35" x="65.999985"/>
+     <use xlink:href="#Satoshi-Regular-31" x="124.299973"/>
+     <use xlink:href="#Satoshi-Regular-25" x="157.699966"/>
+    </g>
+   </g>
+   <g id="text_12">
+    <!-- +38% -->
+    <g style="fill: #913d27" transform="translate(521.006164 179.299445)scale(0.14 -0.14)">
+     <defs>
+      <path id="Satoshi-Regular-38" d="M 326 1248 
+C 326 461 986 -77 1958 -77 
+C 2931 -77 3590 461 3590 1242 
+C 3590 1818 3238 2278 2707 2445 
+C 3162 2618 3418 2995 3418 3475 
+C 3418 4186 2835 4666 1965 4666 
+C 1088 4666 486 4186 486 3482 
+C 486 3008 749 2630 1210 2445 
+C 666 2259 326 1811 326 1248 
+z
+M 922 3469 
+C 922 3949 1331 4256 1958 4256 
+C 2579 4256 2982 3949 2982 3456 
+C 2982 2950 2579 2624 1958 2624 
+C 1331 2624 922 2963 922 3469 
+z
+M 781 1286 
+C 781 1850 1242 2214 1952 2214 
+C 2675 2214 3136 1850 3136 1286 
+C 3136 717 2662 339 1965 339 
+C 1254 339 781 717 781 1286 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Satoshi-Regular-2b"/>
+     <use xlink:href="#Satoshi-Regular-33" x="65.999985"/>
+     <use xlink:href="#Satoshi-Regular-38" x="122.799973"/>
+     <use xlink:href="#Satoshi-Regular-25" x="183.999969"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- +81% -->
+    <g style="fill: #913d27" transform="translate(746.658885 206.515317)scale(0.14 -0.14)">
+     <use xlink:href="#Satoshi-Regular-2b"/>
+     <use xlink:href="#Satoshi-Regular-38" x="65.999985"/>
+     <use xlink:href="#Satoshi-Regular-31" x="127.199982"/>
+     <use xlink:href="#Satoshi-Regular-25" x="160.599976"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- Lower TWIST2 error -->
+    <g style="fill: #176b61" transform="translate(184.821765 25.81119)scale(0.12 -0.12)">
+     <defs>
+      <path id="Satoshi-Regular-4c" d="M 1018 4582 
+L 557 4582 
+L 557 0 
+L 3123 0 
+L 3123 422 
+L 1018 422 
+L 1018 4582 
+z
+" transform="scale(0.015625)"/>
+      <path id="Satoshi-Regular-77" d="M 1114 0 
+L 1555 0 
+L 2195 1946 
+C 2278 2202 2330 2387 2374 2554 
+C 2413 2368 2464 2176 2541 1946 
+L 3181 0 
+L 3610 0 
+L 4659 3098 
+L 4198 3098 
+L 3584 1229 
+C 3475 896 3462 819 3398 563 
+C 3341 794 3264 1062 3206 1229 
+L 2598 3098 
+L 2144 3098 
+L 1530 1229 
+C 1498 1126 1395 813 1344 563 
+C 1280 813 1222 1024 1152 1229 
+L 544 3098 
+L 90 3098 
+L 1114 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Satoshi-Regular-54" d="M 77 4160 
+L 1485 4160 
+L 1485 0 
+L 1946 0 
+L 1946 4160 
+L 3360 4160 
+L 3360 4582 
+L 77 4582 
+L 77 4160 
+z
+" transform="scale(0.015625)"/>
+      <path id="Satoshi-Regular-57" d="M 1459 0 
+L 1901 0 
+L 3130 3891 
+L 4358 0 
+L 4794 0 
+L 6170 4582 
+L 5702 4582 
+L 4755 1427 
+C 4704 1254 4646 1030 4576 678 
+C 4506 973 4442 1203 4371 1434 
+L 3373 4582 
+L 2893 4582 
+L 1894 1434 
+C 1824 1210 1760 1011 1683 678 
+C 1626 979 1568 1210 1504 1434 
+L 576 4582 
+L 96 4582 
+L 1459 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Satoshi-Regular-49" d="M 1018 4582 
+L 557 4582 
+L 557 0 
+L 1018 0 
+L 1018 4582 
+z
+" transform="scale(0.015625)"/>
+      <path id="Satoshi-Regular-53" d="M 282 3392 
+C 282 2765 659 2355 1376 2182 
+L 2150 1990 
+C 2643 1875 2874 1606 2874 1197 
+C 2874 672 2445 346 1773 346 
+C 1146 346 723 659 698 1139 
+L 224 1139 
+C 282 390 883 -77 1773 -77 
+C 2720 -77 3334 429 3334 1222 
+C 3334 1843 2963 2253 2246 2426 
+L 1459 2618 
+C 979 2739 742 2995 742 3398 
+C 742 3917 1165 4250 1811 4250 
+C 2387 4250 2739 3955 2790 3437 
+L 3258 3437 
+C 3187 4205 2643 4666 1818 4666 
+C 896 4666 282 4160 282 3392 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Satoshi-Regular-4c"/>
+     <use xlink:href="#Satoshi-Regular-6f" x="50.899994"/>
+     <use xlink:href="#Satoshi-Regular-77" x="107.699982"/>
+     <use xlink:href="#Satoshi-Regular-65" x="181.899963"/>
+     <use xlink:href="#Satoshi-Regular-72" x="234.699951"/>
+     <use xlink:href="#Satoshi-Regular-20" x="269.199936"/>
+     <use xlink:href="#Satoshi-Regular-54" x="296.899933"/>
+     <use xlink:href="#Satoshi-Regular-57" x="350.59993"/>
+     <use xlink:href="#Satoshi-Regular-49" x="448.499924"/>
+     <use xlink:href="#Satoshi-Regular-53" x="473.099915"/>
+     <use xlink:href="#Satoshi-Regular-54" x="529.399902"/>
+     <use xlink:href="#Satoshi-Regular-32" x="583.099899"/>
+     <use xlink:href="#Satoshi-Regular-20" x="639.299896"/>
+     <use xlink:href="#Satoshi-Regular-65" x="666.999893"/>
+     <use xlink:href="#Satoshi-Regular-72" x="719.799881"/>
+     <use xlink:href="#Satoshi-Regular-72" x="754.299866"/>
+     <use xlink:href="#Satoshi-Regular-6f" x="788.79985"/>
+     <use xlink:href="#Satoshi-Regular-72" x="845.599838"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- Higher TWIST2 error -->
+    <g style="fill: #913d27" transform="translate(503.463765 25.666815)scale(0.12 -0.12)">
+     <defs>
+      <path id="Satoshi-Regular-48" d="M 1018 0 
+L 1018 2112 
+L 3494 2112 
+L 3494 0 
+L 3949 0 
+L 3949 4582 
+L 3494 4582 
+L 3494 2541 
+L 1018 2541 
+L 1018 4582 
+L 557 4582 
+L 557 0 
+L 1018 0 
+z
+" transform="scale(0.015625)"/>
+      <path id="Satoshi-Regular-67" d="M 250 1638 
+C 250 794 787 96 1670 96 
+C 2202 96 2630 352 2842 787 
+L 2842 51 
+C 2842 -595 2419 -1024 1786 -1024 
+C 1229 -1024 845 -730 749 -230 
+L 307 -230 
+C 429 -979 986 -1427 1779 -1427 
+C 2688 -1427 3277 -826 3277 96 
+L 3277 3098 
+L 2893 3098 
+L 2848 2477 
+C 2650 2931 2240 3181 1702 3181 
+C 794 3181 250 2483 250 1638 
+z
+M 691 1645 
+C 691 2272 1075 2790 1741 2790 
+C 2419 2790 2803 2304 2803 1645 
+C 2803 979 2406 493 1734 493 
+C 1082 493 691 1011 691 1645 
+z
+" transform="scale(0.015625)"/>
+      <path id="Satoshi-Regular-68" d="M 902 6 
+L 902 1690 
+C 902 2285 1248 2778 1914 2778 
+C 2394 2778 2733 2522 2733 1798 
+L 2733 0 
+L 3174 0 
+L 3174 1894 
+C 3174 2675 2810 3181 1997 3181 
+C 1478 3181 1101 2931 902 2560 
+L 902 4666 
+L 461 4666 
+L 461 6 
+L 902 6 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Satoshi-Regular-48"/>
+     <use xlink:href="#Satoshi-Regular-69" x="70.499985"/>
+     <use xlink:href="#Satoshi-Regular-67" x="91.799973"/>
+     <use xlink:href="#Satoshi-Regular-68" x="150.199966"/>
+     <use xlink:href="#Satoshi-Regular-65" x="206.399963"/>
+     <use xlink:href="#Satoshi-Regular-72" x="259.199951"/>
+     <use xlink:href="#Satoshi-Regular-20" x="293.699936"/>
+     <use xlink:href="#Satoshi-Regular-54" x="321.399933"/>
+     <use xlink:href="#Satoshi-Regular-57" x="375.09993"/>
+     <use xlink:href="#Satoshi-Regular-49" x="472.999924"/>
+     <use xlink:href="#Satoshi-Regular-53" x="497.599915"/>
+     <use xlink:href="#Satoshi-Regular-54" x="553.899902"/>
+     <use xlink:href="#Satoshi-Regular-32" x="607.599899"/>
+     <use xlink:href="#Satoshi-Regular-20" x="663.799896"/>
+     <use xlink:href="#Satoshi-Regular-65" x="691.499893"/>
+     <use xlink:href="#Satoshi-Regular-72" x="744.299881"/>
+     <use xlink:href="#Satoshi-Regular-72" x="778.799866"/>
+     <use xlink:href="#Satoshi-Regular-6f" x="813.29985"/>
+     <use xlink:href="#Satoshi-Regular-72" x="870.099838"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6720de2717">
+   <rect x="164.16" y="34.776" width="640.224" height="183.816"/>
+  </clipPath>
+ </defs>
+</svg>
