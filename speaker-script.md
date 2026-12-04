@@ -10,7 +10,7 @@ Recent work has proposed different methods for humanoid general motion tracking,
 
 *Reveal YAHMP and follow the blue blocks from top to bottom.*
 
-That’s why we built YAHMP, an open-source framework for studying how those choices affect policy performance. We vary the motion command structure and the observation history size. We compare direct and residual action formulation, different actuation profiles, and train with or without random hand forces. We also compare single-stage PPO and teacher–student training.
+That’s why we built YAHMP, an open-source framework, to study how different modeling and training factors affect tracking performance. We vary the motion command structure and the observation history size. We compare direct and residual action formulation, different actuation profiles, and train with or without random hand forces. We also compare single-stage PPO and teacher–student training.
 
 ## 3. Training and evaluation
 
