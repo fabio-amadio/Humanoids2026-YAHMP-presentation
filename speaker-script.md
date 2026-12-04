@@ -57,8 +57,8 @@ Teacher guidance yields only modest tracking gains despite the additional traini
 
 ## 8. Actuation profile — simulation comparison
 
-Recent tracking methods use different PD gains and action scales. In our nominal, mechanics-based profile, we derive the gains from reflected inertia and select action scales according to each joint's torque limit, as in BeyondMimic. This gives moderate impedance and overdamping.
-For the stiffer profile, we use higher PD gains drawn from prior humanoid tracking work and the same fixed action scale for every joint.
+Recent tracking methods use different PD gains and action scales. In our nominal, mechanics-based profile, we derive the PD gains from reflected actuator inertia, as in BeyondMimic. These gains give us moderate impedance and overdamping. We then select action scales according to each joint's torque limit.
+For the alternative profile, we use higher PD gains and a single action scale for all joints, taking the values from previous humanoid tracking methods.
 
 *Reveal Simulation comparison. Move from the tracking table to the peak torques below.*
 

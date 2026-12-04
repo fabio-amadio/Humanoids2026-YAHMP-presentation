@@ -352,11 +352,11 @@
         <dl class="comparison-options">
           <div>
             <dt>Mechanics-based – <em>nominal</em></dt>
-            <dd><strong>Derive PD gains from reflected inertia</strong> as in <i>BeyondMimic</i>.<br><strong>Moderate impedance</strong> and <strong>overdamping</strong>.<br>Scale actions relative to each joint’s torque limit.</dd>
+            <dd><strong>Derive PD gains from reflected actuator inertia</strong> as in <i>BeyondMimic</i>, resulting in <strong>moderate impedance</strong> and <strong>overdamping</strong>. Scale actions by each joint's torque limit.</dd>
           </div>
           <div>
             <dt>Stiffer fixed-scale</dt>
-            <dd>Use <strong>higher PD gains</strong> drawn from prior humanoid tracking work. Set the <strong>same fixed action scale</strong> for every joint.</dd>
+            <dd>For the alternative profile, we use <strong>higher PD gains</strong> and <strong>a single action scale for all joints</strong>. We take these values from previous humanoid tracking methods.</dd>
           </div>
         </dl>
         <h3 class="comparison-subtitle hidden" data-reveal-group="results">Simulation comparison</h3>
