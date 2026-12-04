@@ -98,11 +98,11 @@ Here you can see the sim-to-real transfer, carried out without the need for fine
 
 The policy also showed significant robustness to external perturbations and the capacity to adapt to soft ground not seen during training.
 
-We conclude with some other examples of continuous tracking of different reference motions, like walking, crouching, and spinning.
+In these last clips, the G1 continuously tracks a sequence of reference motions, including walking, crouching, and spinning in-place.
 
 ## 15. Conclusions
 
-We studied humanoid motion tracking design choices through ablations in simulation and tests on the real G1.
+To conclude, these are the design choices that mattered most in our simulation experiments and tests on the real G1.
 
 Including explicit reference joint velocities and a ten-step history in the observations gave the clearest gains in tracking accuracy.
 For the actuation profile, moderate stiffness and overdamping helped limit torque peaks and oscillations while maintaining good tracking accuracy.
