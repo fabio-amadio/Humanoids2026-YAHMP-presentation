@@ -104,7 +104,7 @@ We conclude with some other examples of continuous tracking of different referen
 
 We studied humanoid motion tracking design choices through ablations in simulation and tests on the real G1.
 
-For the policy inputs, explicit reference joint velocities and a ten-step observation history gave the clearest gains in tracking accuracy.
+Including explicit reference joint velocities and a ten-step history in the observations gave the clearest gains in tracking accuracy.
 For the actuation profile, moderate stiffness and overdamping helped limit torque peaks and oscillations while maintaining good tracking accuracy.
 Incorporating random hand pushes during training helps the robot sustain external loads and perform forceful interactions.
 
