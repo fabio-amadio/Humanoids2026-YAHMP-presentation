@@ -46,12 +46,12 @@ z
    <g id="line2d_1">
     <path d="M 203.184878 61.797073 
 L 203.184878 12.762439 
-" clip-path="url(#p632b21931f)" style="fill: none; stroke: #16687c; stroke-width: 2; stroke-linecap: round"/>
+" clip-path="url(#p632b21931f)" style="fill: none; stroke: #000000; stroke-width: 2; stroke-linecap: round"/>
    </g>
    <g id="line2d_2">
     <path d="M 255.242195 96.39 
 L 255.242195 33.249512 
-" clip-path="url(#p632b21931f)" style="fill: none; stroke: #142b44; stroke-width: 2; stroke-linecap: round"/>
+" clip-path="url(#p632b21931f)" style="fill: none; stroke: #000000; stroke-width: 2; stroke-linecap: round"/>
    </g>
    <g id="line2d_3">
     <path d="M 68.507561 37.279756 
@@ -530,24 +530,24 @@ z
    <g id="patch_4">
     <path d="M 172.958049 16.792683 
 Q 188.071463 16.792683 201.787336 16.792683 
-" style="fill: none; stroke: #142b44; stroke-width: 1.25; stroke-linecap: round"/>
+" style="fill: none; stroke: #000000; stroke-width: 1.25; stroke-linecap: round"/>
     <path d="M 197.787336 14.792683 
 L 201.787336 16.792683 
 L 197.787336 18.792683 
 L 197.787336 14.792683 
 z
-" style="fill: #142b44; stroke: #142b44; stroke-width: 1.25; stroke-linecap: round"/>
+" style="stroke: #000000; stroke-width: 1.25; stroke-linecap: round"/>
    </g>
    <g id="patch_5">
     <path d="M 172.958049 57.766829 
 Q 188.071463 57.766829 201.787336 57.766829 
-" style="fill: none; stroke: #142b44; stroke-width: 1.25; stroke-linecap: round"/>
+" style="fill: none; stroke: #000000; stroke-width: 1.25; stroke-linecap: round"/>
     <path d="M 197.787336 55.766829 
 L 201.787336 57.766829 
 L 197.787336 59.766829 
 L 197.787336 55.766829 
 z
-" style="fill: #142b44; stroke: #142b44; stroke-width: 1.25; stroke-linecap: round"/>
+" style="stroke: #000000; stroke-width: 1.25; stroke-linecap: round"/>
    </g>
    <g id="text_6">
     <!-- × -->
@@ -575,35 +575,35 @@ z
    <g id="patch_6">
     <path d="M 203.184878 37.279756 
 Q 229.213537 37.279756 253.844653 37.279756 
-" style="fill: none; stroke: #16687c; stroke-width: 1.25; stroke-linecap: round"/>
+" style="fill: none; stroke: #000000; stroke-width: 1.25; stroke-linecap: round"/>
     <path d="M 249.844653 35.279756 
 L 253.844653 37.279756 
 L 249.844653 39.279756 
 L 249.844653 35.279756 
 z
-" style="fill: #16687c; stroke: #16687c; stroke-width: 1.25; stroke-linecap: round"/>
+" style="stroke: #000000; stroke-width: 1.25; stroke-linecap: round"/>
    </g>
    <g id="patch_7">
     <path d="M 172.958049 92.359756 
 Q 214.100122 92.359756 253.844653 92.359756 
-" style="fill: none; stroke: #142b44; stroke-width: 1.25; stroke-linecap: round"/>
+" style="fill: none; stroke: #000000; stroke-width: 1.25; stroke-linecap: round"/>
     <path d="M 249.844653 90.359756 
 L 253.844653 92.359756 
 L 249.844653 94.359756 
 L 249.844653 90.359756 
 z
-" style="fill: #142b44; stroke: #142b44; stroke-width: 1.25; stroke-linecap: round"/>
+" style="stroke: #000000; stroke-width: 1.25; stroke-linecap: round"/>
    </g>
    <g id="patch_8">
     <path d="M 255.242195 65.15561 
 Q 271.027317 65.15561 285.414897 65.15561 
-" style="fill: none; stroke: #142b44; stroke-width: 1.25; stroke-linecap: round"/>
+" style="fill: none; stroke: #000000; stroke-width: 1.25; stroke-linecap: round"/>
     <path d="M 281.414897 63.15561 
 L 285.414897 65.15561 
 L 281.414897 67.15561 
 L 281.414897 63.15561 
 z
-" style="fill: #142b44; stroke: #142b44; stroke-width: 1.25; stroke-linecap: round"/>
+" style="stroke: #000000; stroke-width: 1.25; stroke-linecap: round"/>
    </g>
    <g id="text_7">
     <!-- Policy -->
@@ -638,13 +638,13 @@ z
    <g id="patch_9">
     <path d="M 349.28122 65.15561 
 Q 376.317439 65.15561 401.956116 65.15561 
-" style="fill: none; stroke: #142b44; stroke-width: 1.25; stroke-linecap: round"/>
+" style="fill: none; stroke: #000000; stroke-width: 1.25; stroke-linecap: round"/>
     <path d="M 397.956116 63.15561 
 L 401.956116 65.15561 
 L 397.956116 67.15561 
 L 397.956116 63.15561 
 z
-" style="fill: #142b44; stroke: #142b44; stroke-width: 1.25; stroke-linecap: round"/>
+" style="stroke: #000000; stroke-width: 1.25; stroke-linecap: round"/>
    </g>
   </g>
  </g>

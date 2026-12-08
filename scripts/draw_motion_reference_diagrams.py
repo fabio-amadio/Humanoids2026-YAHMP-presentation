@@ -26,9 +26,9 @@ def draw_motion_reference_diagram(include_velocities, output):
     def label(x, y, text, *, size=13, color=INK, align="center"):
         return axis.text(x, y, text, ha=align, va="center", fontsize=size, color=color)
 
-    def arrow(start, end, color=INK):
+    def arrow(start, end):
         axis.annotate("", xy=end, xytext=start, arrowprops={
-            "arrowstyle": "-|>", "color": color, "linewidth": 1.25,
+            "arrowstyle": "-|>", "color": "black", "linewidth": 1.25,
             "shrinkA": 0, "shrinkB": 0, "mutation_scale": 10,
         })
 
@@ -54,14 +54,14 @@ def draw_motion_reference_diagram(include_velocities, output):
     label(input_label_x, proprioception_y, "Proprioception", size=12, align="left")
 
     axis.plot([command_bus, command_bus], [base_y - .12, position_y + .12],
-              color=ACCENT, linewidth=2.0, solid_capstyle="round")
+              color="black", linewidth=2.0, solid_capstyle="round")
     axis.plot([observation_bus, observation_bus], [proprioception_y - .12, velocity_y + .12],
-              color=INK, linewidth=2.0, solid_capstyle="round")
+              color="black", linewidth=2.0, solid_capstyle="round")
 
     arrow((input_wire_x, position_y), (command_bus, position_y))
     arrow((input_wire_x, base_y), (command_bus, base_y))
     if include_velocities:
-        arrow((input_wire_x, velocity_y), (command_bus, velocity_y), ACCENT)
+        arrow((input_wire_x, velocity_y), (command_bus, velocity_y))
     else:
         figure.canvas.draw()
         label_right = velocity_label.get_window_extent().x1
@@ -72,7 +72,7 @@ def draw_motion_reference_diagram(include_velocities, output):
                   color=MUTED, linestyle="--", linewidth=1.15)
         label(5.73, velocity_y, "×", size=18, color=REMOVED)
 
-    arrow((command_bus, velocity_y), (observation_bus, velocity_y), ACCENT)
+    arrow((command_bus, velocity_y), (observation_bus, velocity_y))
     arrow((input_wire_x, proprioception_y), (observation_bus, proprioception_y))
     arrow((observation_bus, policy_y), (policy_x, policy_y))
 
