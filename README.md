@@ -16,21 +16,12 @@ replay, or seek.
 - `style.css` and `navigation.js` provide the shared layout, navigation, and video playback.
 - `media/` contains only the assets used by the deck, including print posters.
 - `speaker-script.md` contains the current talk script.
-- `sources/` contains the conference paper, YAHMP pipeline figure, and evaluation CSVs used to regenerate the tracking plot.
+- `sources/` contains the conference paper.
 - `scripts/` contains the scripts for regenerating diagrams and plots.
 
 The original video archives and previous Lyon/JNRH presentation materials are not part of this presentation repository. The slide videos are self-contained in `media/`.
 
 ## Edit and print
-
-Regenerate the optional tracking boxplots with `python3 scripts/plot_tracking_ablations.py`
-using Python with Matplotlib and NumPy. The script reads four CSVs in
-`sources/evaluations/` copied from YAHMP's `assets/logs/hum2026_cross_eval/`.
-The original run IDs are `m9b6wla7` (Nominal), `6j0rl3lu` (Pos-ref-only),
-`ecv01j9q` (No history), and `s3dqxo63` (History-20).
-The SVG shows three panels from the Fig. 2 comparison with the original
-policy colors, nominal medians, and 1.5-IQR whiskers. Significance annotations
-are omitted in the projection version. The generated SVG is local.
 
 Edit slide order, text, and references in `presentation.html`. Add slides
 as `<section class="slide">` elements inside `#presentation` and update
