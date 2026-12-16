@@ -61,6 +61,7 @@ def draw_comparison():
 
 
 def main():
+    OUTPUT.parent.mkdir(exist_ok=True)
     with TemporaryDirectory() as directory:
         # Matplotlib needs the OpenType version of the deck's web font.
         font_path = Path(directory) / "Satoshi-Regular.otf"

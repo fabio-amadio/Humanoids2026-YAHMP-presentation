@@ -91,6 +91,7 @@ def draw_action_diagram(residual, output):
 
 
 if __name__ == "__main__":
+    MEDIA.mkdir(exist_ok=True)
     with matplotlib.rc_context({"mathtext.fontset": "cm", "svg.hashsalt": "yahmp-action-diagrams"}):
         draw_action_diagram(True, MEDIA / "residual-actions.svg")
         draw_action_diagram(False, MEDIA / "non-residual-actions.svg")

@@ -21,6 +21,19 @@ replay, or seek.
 
 The original video archives and previous Lyon/JNRH presentation materials are not part of this presentation repository. The slide videos are self-contained in `media/`.
 
+## Regenerate the five SVG figures
+
+From the repository root, run the following in a Python environment.
+The scripts use Matplotlib and fontTools. The comparison plot reads
+`fonts/satoshi_regular.woff`. All other media are static assets.
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 scripts/draw_action_diagrams.py
+python3 scripts/draw_motion_reference_diagrams.py
+python3 scripts/plot_twist2_comparison.py
+```
+
 ## Edit and print
 
 Edit slide order, text, and references in `presentation.html`. Add slides

@@ -1,0 +1,2 @@
+fonttools
+matplotlib>=3.5

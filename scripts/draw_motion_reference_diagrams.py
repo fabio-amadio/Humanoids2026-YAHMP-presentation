@@ -88,6 +88,7 @@ def draw_motion_reference_diagram(include_velocities, output):
 
 
 if __name__ == "__main__":
+    MEDIA.mkdir(exist_ok=True)
     with matplotlib.rc_context({"mathtext.fontset": "cm", "svg.hashsalt": "yahmp-motion-reference"}):
         draw_motion_reference_diagram(True, MEDIA / "motion-reference-nominal.svg")
         draw_motion_reference_diagram(False, MEDIA / "motion-reference-pos-only.svg")
